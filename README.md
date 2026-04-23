@@ -56,14 +56,14 @@ The dataset includes:
 ## 📊 Key Insights
 
 ### Crash Distribution by Area Type
-![Area Type](screenshots/area_type_distribution.png)
+![Area Type](nz-crash-data-analysis/screenshots/area_type_distribution.png)
 
 - Urban areas have significantly higher crash counts compared to open roads  
 
 ---
 
 ### Crash Severity Distribution
-![Severity](screenshots/severity_distribution.png)
+![Severity](nz-crash-data-analysis/screenshots/severity_distribution.png)
 
 - Majority of crashes are non-injury  
 - Serious and fatal crashes represent a smaller but critical portion  
@@ -71,9 +71,10 @@ The dataset includes:
 ---
 
 ### Crash Trend Over Years
-![Trend](screenshots/crash_trend_by_year.png)
+![Trend](nz-crash-data-analysis/screenshots/crash_trend_by_year.png)
 
 - Crash trends fluctuate over time with a noticeable recent decline  
+ 
 
 ## 📁 Project Structure
 ```
